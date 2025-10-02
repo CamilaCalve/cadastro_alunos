@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Notas</title>
+
+    <style>
+
+        *{
+            font-family: Arial, sans-serif;
+        }
+
+        .container{
+            padding: 30px;
+        }
+
+        input{
+            padding: 8px;
+            border-radius: 5px;
+            width: 200px;
+        }
+
+        button{
+            padding: 8px;
+            border-radius: 5px;
+            background-color:  #5c5c6d;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover{
+            background-color: #414250;
+            transform: translateY(5px) scale(1.03);
+        }
+
+        .corAprovado{
+            color: green;
+        }
+
+        .corReprovado{
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Cadastro de Notas</h1>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required><br><br>
+            <label for="nota">Nota:</label>
+            <input type="number" id="nota" name="nota" step="0.01" required><br><br>
+
+            <button onclick="cadastrarNota()">Cadastrar</button>
+            <button onclick="mostrarTodos()">Mostrar Todos os ALunos</button>
+            <button onclick="mostrarAprovados()">Mostrar Aprovados</button>
+            <button onclick="mostrarReprovados()">Mostrar Reprovados</button>
+
+            <div id="lista"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
